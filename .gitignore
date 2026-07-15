@@ -1,0 +1,9 @@
+# Exclude python cache and notebook checkpoints
+__pycache__/
+.ipynb_checkpoints/
+.virtualenv/
+venv/
+.env
+
+# VS Code settings
+.vscode/
