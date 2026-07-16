@@ -122,4 +122,4 @@ Directional accuracy (predicting if the next-day price goes Up or Down) was comp
 
 ## 🔗 Related Projects
 
-- [Stock Direction Predictor (LSTM)](https://github.com/SaitirthaBehera/stock-direction-predictor) — predicts direction (up/down) using deep learning.
+- [Stock Direction Predictor (LSTM)](https://github.com/SaitirthaBehera/stock-direction-predictor) — predicts direction (up/down) using deep learning
