@@ -1,8 +1,8 @@
-# 📈 Large-Cap Stock Price Predictor (XGBoost)
+# 📈 Multi-Cap Stock Price Predictor (XGBoost)
 
-A machine learning project that predicts the **next-day closing price and direction** of high-cap Indian stocks using technical indicators and an XGBoost Regressor, trained on 10 years of historical data.
+A machine learning project that predicts the **next-day closing price and direction** of Indian equities across various market capitalizations (Large, Mid, and Small-Caps) using technical indicators and an XGBoost Regressor, trained on 10 years of historical data.
 
-> ⚠️ This model is designed for stable, institutional, trend-following Large-Cap stocks. It does NOT generalize well to highly volatile mid/small-caps or news-sensitive banking stocks.
+> ⚠️ This model is designed for trend-following equities. While it generalizes well across all market capitalizations (showing the highest outperformance in Small-Caps), it struggles with news-sensitive sectors (such as Banking) or stocks undergoing extreme, sudden price spikes/crashes.
 
 ---
 
